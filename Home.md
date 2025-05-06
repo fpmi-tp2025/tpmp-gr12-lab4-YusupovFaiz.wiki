@@ -9,7 +9,7 @@ Welcome to the tpmp-gr12-lab4-YusupovFaiz wiki!
 - Выполнение различных SQL-запросов (вставка, удаление, обновление, выборка).
 
 ### Ссылки
-- [Глоссарий](#glossary)
+- [Глоссарий](glossary)
 - [Функциональные требования](functional-requirements)
 - [Спецификация проекта](project-specification)
 - [Дополнительная спецификация](additional-specification)
